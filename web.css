@@ -1,0 +1,54 @@
+/*External CSS File */
+
+header{
+	background-color:#ffcccf;
+	color: white;
+	padding:15px;
+	text-align:center;
+}
+nav a{
+	margin: 0 15px;
+	color:white;
+	text-decoration:none;
+}
+form- selecton{
+	background-color:#ffcccc;
+	padding:10px;
+}
+form{
+	background-color:#99ffcc;
+	padding:20px;
+	border:1px solid #ccc;
+	width:400px;
+	margin:0 auto;
+}
+input,select,textarea,button{
+	margin:5px 0;
+	padding :8px;
+}
+button{
+	background-color:#ffff99;
+	colour:white;
+	border:none;
+	cursor:pointer;
+}
+button:hover{
+	background-color:#ff99ff;
+}
+.remember-me{
+	display:flex;
+	align-items:center;
+	margin:10px 0;
+}
+.remember-me input{
+	margin-right:5px;
+}
+footer{
+	backgrount-color:#000000;
+	color:white;
+	text-align:center;
+	padding:14px;
+}
+
+	
+	
